@@ -27,7 +27,7 @@ assign p="2345678jkfowowkj";
 
 // module instantiation 
  
-top AINS(clk, rst, enb, key, plaintext, FINAL_out);
+AES_encryption_top top(clk, rst, enb, key, plaintext, FINAL_out, out_valid);
 
  always #5 clk=~clk;
 
