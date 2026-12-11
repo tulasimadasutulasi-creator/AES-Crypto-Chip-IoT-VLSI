@@ -32,11 +32,12 @@ AES (Advanced Encryption Standard) is a symmetric-key encryption algorithm used 
 
 ## Repository Structure
 ```text
-AES_Crypto_Chip_GitHub/
-├── RTL/
-│   └── Verilog source files
+
+AES-Crypto-Chip-IoT-VLSI/
+├── Verilog RTL source files (.v)
 └── README.md
 ```
+
 
 ## Learning Outcomes
 - Verilog HDL programming
