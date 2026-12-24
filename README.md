@@ -45,6 +45,7 @@ AES-Crypto-Chip-IoT-VLSI/
 - RTL design
 - Digital design simulation
 - VLSI design workflow
+<img width="1366" height="768" alt="AES_Simulation_Result png" src="https://github.com/user-attachments/assets/be9215e0-208a-46ee-a598-79a283cc6ef8" />
 
 ## Tools
 Xilinx Vivado 2023.1
