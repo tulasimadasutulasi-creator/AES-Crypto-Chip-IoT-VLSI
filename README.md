@@ -1,59 +1,99 @@
-# AES Crypto Chip for IoT Applications Using VLSI Design
 
-## Project Overview
-This project focuses on an AES-based crypto chip for securing data in Internet of Things (IoT) applications using Verilog HDL.
+# 🔐 AES Crypto Chip for IoT Applications Using VLSI Design
 
-AES (Advanced Encryption Standard) is a symmetric-key encryption algorithm used to protect information.
+### Design and Implementation Using Verilog HDL and Xilinx Vivado
 
-## Objectives
+## 📌 Project Overview
+
+This project focuses on the design and implementation of an AES-based crypto chip for securing data in Internet of Things (IoT) applications.
+
+The design uses Verilog HDL to develop hardware modules for AES encryption and decryption. The RTL design is simulated and synthesized using Xilinx Vivado 2023.1.
+
+AES (Advanced Encryption Standard) is a symmetric-key encryption algorithm used to protect sensitive information.
+
+## 🎯 Project Objectives
+
 - Understand AES encryption and decryption.
-- Develop RTL modules using Verilog HDL.
+- Design RTL modules using Verilog HDL.
 - Study hardware-based data security.
-- Perform design simulation using Xilinx Vivado.
+- Simulate and synthesize the design using Xilinx Vivado.
+- Explore VLSI-based security solutions for IoT applications.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - Verilog HDL
 - Xilinx Vivado 2023.1
-- RTL Design and Simulation
+- RTL Design
+- Functional Simulation
+- Logic Synthesis
 
-## Project Modules
-- AES encryption
-- AES decryption
-- Key expansion
-- S-Box and inverse S-Box
-- Affine transformations
-- Supporting arithmetic and logic modules
-- Testbench files
+## ⚙️ Project Modules
 
-## Applications
-- IoT data security
-- Secure communication
-- Embedded security systems
+The design includes the following modules:
 
-## Repository Structure
-```text
+- AES Encryption
+- AES Decryption
+- Key Expansion
+- S-Box and Inverse S-Box
+- Affine Transformations
+- Supporting Arithmetic and Logic Modules
+- Testbench
 
-AES-Crypto-Chip-IoT-VLSI/
-├── Verilog RTL source files (.v)
-└── README.md
-```
+## 🔄 Design and Implementation Flow
 
+1. Study the AES algorithm.
+2. Develop RTL modules using Verilog HDL.
+3. Integrate the required AES modules.
+4. Develop the testbench.
+5. Perform functional simulation in Vivado.
+6. Examine the RTL schematic.
+7. Perform synthesis and review the synthesis report.
 
-## Learning Outcomes
+## 📊 Results
+
+### 1. AES Simulation Result
+
+![AES Simulation Result](Results/AES_Simulation_Result.png.jpg)
+
+*Simulation waveform of the AES design.*
+
+### 2. RTL Schematic
+
+![AES RTL Schematic](Results/AES_RTL_Schematic.png.jpg)
+
+*RTL schematic showing the design structure.*
+
+### 3. Synthesis Report
+
+![AES Synthesis Report](Results/AES_Synthesis_Report.png.jpg)
+
+*Synthesis results generated using Xilinx Vivado.*
+
+## 🌍 Applications
+
+- IoT Data Security
+- Secure Communication
+- Embedded Security Systems
+- Hardware-Based Cryptographic Applications
+
+## 📚 Learning Outcomes
+
 - Verilog HDL programming
 - AES algorithm concepts
-- RTL design
-- Digital design simulation
+- RTL design methodology
+- Functional simulation
+- Digital hardware design
 - VLSI design workflow
 
-  
-## Results
-<img width="1366" height="768" alt="AES_Simulation_Result png" src="https://github.com/user-attachments/assets/be9215e0-208a-46ee-a598-79a283cc6ef8" />
-<img width="1366" height="768" alt="AES_RTL_Schematic png" src="https://github.com/user-attachments/assets/4c57f338-1862-4084-b588-56aeed7ca3b0" />
-<img width="1366" height="768" alt="AES_Synthesis_Report png" src="https://github.com/user-attachments/assets/cba9998b-2b04-4717-8a44-6284bd481889" />
+## ⚠️ Project Scope
 
-## Tools
-Xilinx Vivado 2023.1
+The project was evaluated through RTL simulation and synthesis using Xilinx Vivado 2023.1. Physical FPGA hardware implementation and board-level testing were not performed.
 
-## Author
+## 👩‍💻 Author
+
+**Madasu Rama Tulasi**
+
 B.Tech – Electronics and Communication Engineering
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0c3d567f-18b4-420c-8460-343422105834" />
