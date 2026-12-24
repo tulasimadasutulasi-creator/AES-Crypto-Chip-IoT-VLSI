@@ -11,6 +11,12 @@ The design uses Verilog HDL to develop hardware modules for AES encryption and d
 
 AES (Advanced Encryption Standard) is a symmetric-key encryption algorithm used to protect sensitive information.
 
+## 👥 Project Type
+
+Final Year B.Tech Team Project
+
+This project was developed as part of our final-year
+academic project by a team of four members.
 ## 🎯 Project Objectives
 
 - Understand AES encryption and decryption.
@@ -89,11 +95,19 @@ The design includes the following modules:
 
 The project was evaluated through RTL simulation and synthesis using Xilinx Vivado 2023.1. Physical FPGA hardware implementation and board-level testing were not performed.
 
-## 👩‍💻 Author
+
+## 👥 Project Team
+
+- Project Type: B.Tech Final Year Team Project
+- Team Size: 4 Members
+- My Role: Team Lead
+
+## 👩‍💻 Contributor
 
 **Madasu Rama Tulasi**
 
 B.Tech – Electronics and Communication Engineering
 
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0c3d567f-18b4-420c-8460-343422105834" />
+
+
